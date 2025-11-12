@@ -1,0 +1,9 @@
+Flask==2.3.3
+Werkzeug==2.3.7
+Jinja2==3.1.2
+Pillow==10.1.0
+twilio==8.3.0
+pytest==7.4.0
+python-dotenv==1.0.1
+requests==2.32.0
+matplotlib==3.8.1

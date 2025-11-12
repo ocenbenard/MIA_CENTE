@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Welcome {{ user.name }}</h2>
+<p>Subscriptions total: {{ subscriptions }}</p>
+<p><a href="/apply_loan">Apply for Loan</a></p>
+<h3>Your Loans</h3>
+<ul>
+  {% for loan in loans %}
+    <li>{{loan.id}} - {{loan.amount}} - {{loan.status}} - Applied {{loan.applied_at}}</li>
+  {% else %}
+    <li>No loans</li>
+  {% endfor %}
+</ul>
+{% endblock %}

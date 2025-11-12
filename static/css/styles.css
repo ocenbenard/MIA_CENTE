@@ -1,0 +1,19 @@
+/* static/css/styles.css */
+:root{
+  --bg:#121212;
+  --panel:#1f1f1f;
+  --text:#e6e6e6;
+  --accent:#31a0a3;
+  --muted:#9aa0a6;
+}
+body { font-family: Arial, sans-serif; margin:0; padding:0; color:var(--text); background:var(--bg); }
+.topbar { display:flex; justify-content:space-between; padding:12px; background:var(--panel); color:var(--text); align-items:center; }
+.topbar nav a{ color:var(--text); margin-left:12px; text-decoration:none; }
+.container { padding:16px; }
+input, button { display:block; margin:8px 0; padding:8px; width:100%; max-width:480px; background:transparent; border:1px solid #333; color:var(--text); }
+button { background:var(--accent); color:white; border:none; }
+.flash-list .flash { padding:8px; margin:8px 0; border-radius:6px; }
+.flash.success { background:#114b3f; }
+.flash.danger { background:#420000; }
+.footer { padding:12px; text-align:center; color:var(--muted); }
+@media(min-width:700px){ .container { padding:40px; } }
